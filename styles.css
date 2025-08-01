@@ -1,0 +1,132 @@
+/* Orange 500: hsl(25, 97%, 53%)
+
+### Neutral
+
+- White: hsl(0, 100%, 100%)
+- Grey 500: hsl(217, 12%, 63%)
+- Grey 900: hsl(213, 19%, 18%)
+- Grey 950: hsl(216, 12%, 8%)*/
+@import url("https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap");
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Overpass", sans-serif;
+  font-size: 15px;
+  background-color: hsl(216, 12%, 8%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
+}
+.container,
+.thank-you {
+  max-width: 400px;
+  background-color: hsl(213, 19%, 18%);
+  padding: 2rem;
+  border-radius: 25px;
+}
+.container > img {
+  padding: 0.8rem;
+  background-color: hsl(208, 15%, 23%);
+  border-radius: 50%;
+}
+
+.container > h2 {
+  color: hsl(0, 100%, 100%);
+  margin: 2rem 0 0.8rem;
+}
+.container > p {
+  line-height: 1.5rem;
+  color: hsl(217, 12%, 63%);
+}
+.container > div {
+  display: flex;
+  justify-content: space-between;
+  margin: 2rem 0;
+}
+.container > div > li {
+  list-style: none;
+}
+.container > div > li > button {
+  padding: 1.2rem 1.2rem 1rem;
+  border-radius: 50%;
+  border: 0;
+  background-color: hsl(208, 15%, 23%);
+  color: hsl(0, 100%, 100%);
+  cursor: pointer;
+}
+.container > div > li > button:hover {
+  background-color: hsl(25, 97%, 53%);
+  color: black;
+}
+.container > div > li > button:focus {
+  background-color: hsl(0, 100%, 100%);
+  color: hsl(213, 19%, 18%);
+}
+.container > button {
+  width: 100%;
+  border-radius: 2rem;
+  border: none;
+  padding: 0.8rem 0 0.6rem;
+  background-color: hsl(25, 97%, 53%);
+  cursor: pointer;
+}
+.container > button:hover {
+  background-color: hsl(0, 100%, 100%);
+}
+.thank-you {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.thank-you > img {
+  margin: 1rem auto 1rem;
+}
+
+.thank-you > .mark {
+  color: hsl(25, 97%, 53%);
+  padding: 0.4rem 1rem 0.2rem;
+  background-color: hsl(208, 15%, 23%);
+  border-radius: 2rem;
+  font-weight: 300;
+  margin: 0.5rem 0 2rem;
+}
+.thank-you > h2 {
+  color: hsl(0, 100%, 100%);
+}
+.thank-you > P {
+  color: hsl(217, 12%, 63%);
+  padding: 1rem;
+  line-height: 1.5rem;
+}
+.thank-you > button {
+  width: 100%;
+  border-radius: 2rem;
+  border: none;
+  padding: 0.8rem 0 0.6rem;
+  background-color: hsl(25, 97%, 53%);
+  cursor: pointer;
+}
+.thank-you > button:hover {
+  background-color: hsl(0, 100%, 100%);
+}
+.hidden {
+  display: none;
+}
+
+.attribution {
+  margin: 2rem 0 1rem;
+  color: hsl(0, 100%, 100%);
+}
